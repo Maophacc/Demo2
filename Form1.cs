@@ -7,7 +7,8 @@ namespace Demo2
         public Form1()
         {
             InitializeComponent();
-            ///cho nhat
+            ///cho nhat ne di choi tet ko qua nha lun
+        
         }
     }
 }
