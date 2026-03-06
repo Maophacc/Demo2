@@ -1,3 +1,5 @@
+using System.Security.Cryptography;
+
 namespace Demo2
 {
     public partial class Form1 : Form
@@ -5,9 +7,7 @@ namespace Demo2
         public Form1()
         {
             InitializeComponent();
-            //chichi
-            //luan
-            //2
+            ///cho nhat
         }
     }
 }
