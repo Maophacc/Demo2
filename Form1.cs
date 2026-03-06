@@ -5,6 +5,7 @@ namespace Demo2
         public Form1()
         {
             InitializeComponent();
+            //chichi
         }
     }
 }
