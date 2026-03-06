@@ -7,6 +7,7 @@ namespace Demo2
             InitializeComponent();
             //chichi
             //luan
+            //2
         }
     }
 }
